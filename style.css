@@ -1201,6 +1201,10 @@ img {
         --font-size-3xl: 1.75rem;
     }
 
+    .hero {
+        padding: 2.5rem 0;
+    }
+
     .hero__container,
     .sobre__container,
     .contato__container {
@@ -1214,22 +1218,17 @@ img {
 
     .hero__image,
     .sobre__image {
-        order: -1;
+        order: 0;
+        margin-top: var(--spacing-lg);
     }
 
-    .hero__image-placeholder,
-    .sobre__image-placeholder {
-        width: 300px;
-        height: 300px;
+    .hero__image-circle {
+        width: min(320px, 80vw);
+        height: min(430px, 70vw);
     }
 
-    .hero__emoji,
-    .sobre__emoji {
-        font-size: 120px;
-    }
-
-    .hero__stats {
-        grid-template-columns: repeat(3, 1fr);
+    .sobre__image img {
+        max-width: min(420px, 100%);
     }
 
     .servicos__container {
@@ -1257,16 +1256,20 @@ img {
         --spacing-4xl: 3rem;
     }
 
+    body {
+        font-size: 0.95rem;
+    }
+
     .section {
         padding: var(--spacing-3xl) 0;
     }
 
-    /* Menu Mobile */
     .nav__menu {
         position: fixed;
         top: 0;
         right: -100%;
-        width: 80%;
+        width: 100%;
+        max-width: 320px;
         height: 100vh;
         background-color: var(--white);
         box-shadow: var(--shadow-xl);
@@ -1282,11 +1285,22 @@ img {
     .nav__list {
         flex-direction: column;
         gap: var(--spacing-lg);
+        align-items: flex-start;
+    }
+
+    .nav__link {
+        display: block;
+        width: 100%;
+        padding: var(--spacing-sm) 0;
     }
 
     .nav__toggle,
     .nav__close {
         display: block;
+    }
+
+    .nav {
+        height: 70px;
     }
 
     .nav__close {
@@ -1295,26 +1309,29 @@ img {
         right: var(--spacing-lg);
     }
 
-    /* Hero */
+    .hero__content {
+        text-align: center;
+    }
+
     .hero__buttons {
         flex-direction: column;
+        align-items: stretch;
     }
 
-    .hero__stats {
-        grid-template-columns: 1fr;
-        gap: var(--spacing-lg);
+    .button {
+        width: 100%;
     }
 
-    .hero__image-placeholder {
-        width: 250px;
-        height: 250px;
+    .hero__image-circle {
+        width: min(280px, 85vw);
+        height: min(380px, 75vw);
     }
 
-    .hero__emoji {
-        font-size: 100px;
+    .hero {
+        background-attachment: scroll;
+        padding: 2rem 0;
     }
 
-    /* Footer */
     .footer__container {
         grid-template-columns: 1fr;
     }
@@ -1325,7 +1342,6 @@ img {
         text-align: center;
     }
 
-    /* Botão scroll to top */
     .scroll-top {
         bottom: 20px;
         right: 20px;
@@ -1333,12 +1349,15 @@ img {
         height: 45px;
     }
 
-    /* Destaques */
+    .contato__detail {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
     .destaques__container {
         grid-template-columns: 1fr;
     }
 
-    /* Galeria */
     .galeria__grid {
         grid-template-columns: 1fr;
     }
@@ -1348,9 +1367,9 @@ img {
         grid-row: span 1;
     }
 
-    /* Hero mobile */
-    .hero {
-        background-attachment: scroll;
+    .feature__item,
+    .beneficio__item {
+        flex-direction: column;
     }
 }
 
@@ -1362,12 +1381,22 @@ img {
         --container-padding: 0.75rem;
     }
 
+    .hero {
+        min-height: auto;
+        padding: 1.5rem 0;
+    }
+
     .hero__title {
         font-size: var(--font-size-3xl);
+        line-height: 1.2;
     }
 
     .section__title {
         font-size: var(--font-size-3xl);
+    }
+
+    .section__subtitle {
+        font-size: 1rem;
     }
 
     .servicos__container {
@@ -1378,17 +1407,22 @@ img {
         padding: var(--spacing-lg);
     }
 
-    .depoimentos__container {
-        grid-template-columns: 1fr;
+    .beneficio__item {
+        text-align: center;
+        padding: var(--spacing-lg);
     }
 
-    .beneficio__item {
-        flex-direction: column;
-        text-align: center;
+    .section__header {
+        margin-bottom: 2rem;
     }
 
     .beneficio__number {
         font-size: var(--font-size-3xl);
+    }
+
+    .hero__image-circle {
+        width: 240px;
+        height: 320px;
     }
 }
 
